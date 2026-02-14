@@ -1,6 +1,6 @@
-# 🛍️ Expo MMKV Zustand Shopping Cart
+# 🛍️ Expo MMKV Zustand simple e-com app
 
-A React Native shopping cart app built with Expo, featuring persistent storage using MMKV and state management with Zustand.
+A React Native e-com app built with Expo, featuring persistent storage using MMKV and state management with Zustand.
 
 ## ✨ Features
 
